@@ -1,7 +1,13 @@
 {
  "source": "https://www.cbnuholdings.com/",
- "count": 13,
+ "count": 14,
  "items": [
+  {
+   "group": "공지사항",
+   "title": "IBK창공·충북대·충남대, 충청권 유망 스타트업 공동 IR 개최",
+   "href": "https://www.cbnuholdings.com/300fc8d8-805b-82a6-b8aa-814ae750ebdf",
+   "date": "2026-11-30"
+  },
   {
    "group": "공지사항",
    "title": "[IBK창공] Fly High with 충남대학교·충북대학교 행사 안내",
@@ -113,5 +119,5 @@
    "href": "https://www.cbnuholdings.com/3bdfc8d8-805b-819e-86ff-cd0caae8359d"
   }
  ],
- "synced_at": "2026-11-23T07:45:28Z"
+ "synced_at": "2026-12-01T06:50:16Z"
 }

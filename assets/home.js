@@ -561,6 +561,22 @@
     for (var i = 0; i < ks.length; i++) if (ks[i].indexOf('__reactFiber') === 0 || ks[i].indexOf('__reactInternalInstance') === 0) return true;
     return false;
   }
+  // 검색 AI용 공고 목록 구조화 데이터(ItemList). 사이트맵 규칙과 같게 자사 페이지·오늘 이전 날짜만 싣는다.
+  function noticeLD(items) {
+    if (document.getElementById('cbnu-notice-ld')) return;
+    var today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+    var list = (items || []).filter(function (it) {
+      return it.href && it.href.indexOf('https://www.cbnuholdings.com/') === 0 && it.href !== 'https://www.cbnuholdings.com/' && (!it.date || it.date <= today);
+    });
+    if (!list.length) return;
+    var s = document.createElement('script');
+    s.type = 'application/ld+json'; s.id = 'cbnu-notice-ld';
+    s.textContent = JSON.stringify({
+      '@context': 'https://schema.org', '@type': 'ItemList', name: '충북대학교기술지주 공지·사업공고',
+      itemListElement: list.slice(0, 20).map(function (it, i) { return { '@type': 'ListItem', position: i + 1, url: it.href, name: it.title }; })
+    });
+    document.head.appendChild(s);
+  }
   var FORCE_AFTER = 40; // 300ms × 40 = 12초 넘게 하이드레이션 신호가 없으면 그냥 넣는다
   function injectOopy(force) {
     if (document.getElementById('cbnu-home')) return true;
@@ -572,6 +588,7 @@
     document.documentElement.classList.add('cbnu-oopy');
     NOTICE = parseNotionNotice(content);
     NOTICE.items = mergeNotices(NOTICE.items, dbNotices());
+    noticeLD(NOTICE.items);
     // 공지를 읽었으면 노션 본문은 데이터 원천으로만 쓰고 화면에서는 숨긴다(레이어가 못 뜨면 본문이 그대로 보이는 안전망 유지)
     if (NOTICE.items.length) document.documentElement.classList.add('cbnu-hide-body'); else document.documentElement.classList.remove('cbnu-hide-body');
     var home = el('<div id="cbnu-home"></div>');

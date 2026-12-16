@@ -1,7 +1,13 @@
 {
  "source": "https://www.cbnuholdings.com/",
- "count": 15,
+ "count": 16,
  "items": [
+  {
+   "group": "공지사항",
+   "title": "AI 이용 전화 응대 중단 및 문의 창구 변경 안내",
+   "href": "https://www.cbnuholdings.com/438fc8d8-805b-8175-8eda-fbd1877ab528",
+   "date": "2026-12-17"
+  },
   {
    "group": "사업공고",
    "title": "[공고 제2026-02호] 2027년 LIPS 연계 투자심의 대상기업 모집 (~12.31.)",
@@ -125,5 +131,5 @@
    "href": "https://www.cbnuholdings.com/3bdfc8d8-805b-819e-86ff-cd0caae8359d"
   }
  ],
- "synced_at": "2026-12-13T00:01:59Z"
+ "synced_at": "2026-12-16T18:54:47Z"
 }

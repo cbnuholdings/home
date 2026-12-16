@@ -35,10 +35,8 @@
         // 2026-08-18 민부장 지시: Growth Hub의 「기술이전신청」 자리를 IR PitchBuilder로(oopy 상단 메뉴와 동일). 기술이전 문의는 히어로·문의 섹션(C-TOM)이 계속 맡는다.
         { name: 'IR PitchBuilder', note: 'IR 작성·진단 도구 (접수번호·접속코드 필요)', href: 'https://pitching.cbnuholdings.com/' },
         // 2026-09-01 오픈: 준비중 안내(/rnd) 경유를 끊고 라이브 주소로 직결. oopy 상단 메뉴도 같은 자리를 함께 고쳤다.
-        { name: 'R&D 기획지원', note: '사업계획서 작성·사전검증 (접속코드 필요)', href: 'https://rnd.cbnuholdings.com' },
-        // 2026-09-15 민부장 지시: CBNU-KNOW 주소 게시. 서비스는 관리자 시범 운영 중(기업 공개 전) — 접속코드 없는 방문자는 로그인 화면에서 막힌다.
-        // 2026-10-27 민부장 지시: 서비스 중단 — 「개선 작업 중」 표기. 링크는 KNOW 의 안내 화면(로그인·API 는 서버가 막음)으로 둔다.
-        { name: 'CBNU-KNOW', note: '서비스 개선 작업 중 (일시 중단)', href: 'https://know.cbnuholdings.com/' }
+        // 2026-12-17 민부장 지시: CBNU-KNOW 서비스 폐지 — 카드 삭제(oopy 상단 메뉴도 함께 삭제).
+        { name: 'R&D 기획지원', note: '사업계획서 작성·사전검증 (접속코드 필요)', href: 'https://rnd.cbnuholdings.com' }
       ] },
     { id: 'hub-project', num: '03', label: 'Program', ko: '지원사업',
       desc: '모집 중인 지원사업과 제작 지원 프로그램을 한 곳에서 확인하세요.',

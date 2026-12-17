@@ -603,9 +603,23 @@
     bindFilters(mid); loadData(mid); bindNotices(mid, NOTICE); bindReveal(document.body);
     return true;
   }
+  // 2026-12-17 민부장 지시: 폐지 서비스(CBNU-KNOW) 링크를 oopy 상단·모바일 메뉴에서 숨김.
+  // oopy 콘솔에서 메뉴를 지우면 이 함수는 할 일이 없어진다(남겨 둬도 무해).
+  var RETIRED = ['know.cbnuholdings.com'];
+  function hideRetired() {
+    RETIRED.forEach(function (host) {
+      var links = document.querySelectorAll('a[href*="' + host + '"]');
+      for (var i = 0; i < links.length; i++) {
+        var a = links[i], p = a.parentNode;
+        if (p && p.tagName === 'DIV' && p.children.length === 1) p.parentNode.removeChild(p);
+        else if (p) p.removeChild(a);
+      }
+    });
+  }
   function runOopy() {
     var tries = 0;
     var tick = function () {
+      hideRetired();
       if (!pathAllowed()) { removeInjected(); return; }
       tries++;
       injectOopy(tries > FORCE_AFTER);

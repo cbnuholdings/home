@@ -53,6 +53,7 @@ oopy/loader_staging.html   리뉴얼안(스테이징) 페이지용 로더
 - **인사말·오시는 길·연락하기** → 각 노션 페이지에서 편집(즉시). 상단 메뉴 Home ▸ 하위 3건은 oopy 콘솔(스타일→상단 메뉴바)에 등록돼 있다.
 - **서비스 링크·문구·디자인 수정** → `assets/home.js`(HUBS·LINKS) / `assets/home.css` 수정 → `git push` → Pages 재배포(1~2분). oopy 쪽 변경 없음.
 - **인사말·오시는 길·연락하기 화면** → `assets/page.js`·`page.css`가 노션 본문을 읽어 그린다. 제목·문단·목록·콜아웃만 그리며, 표·이미지 등 다른 블록을 넣으면 그 페이지는 노션 원래 화면으로 나온다. 되돌리려면 그 페이지 맨 위 html 코드블록(`oopy/loader_page.html`)을 지운다.
+- **자회사 제도 소개·자회사 현황 화면** → 같은 `assets/page.js`·`page.css`. 제도 소개는 8단계 표·성장 단계 표·경로 목록만 그리며, 새 그림이나 다른 모양의 표가 들어가면 노션 원래 화면으로 나온다. 현황의 분야 분류 규칙(`TAGS`)은 `scripts/sync_subsidiaries.py`의 `CAT_RULES`와 함께 고친다.
 - **구성원 입구(/admin) 시스템 추가·수정** → `assets/admin.js`의 GROUPS 수정 → `git push`. 노션 「내부 구성원용」 본문의 링크는 화면이 못 뜰 때만 보이는 예비용이다. 되돌리려면 그 페이지 맨 위 html 코드블록을 지운다.
 - **되돌리기** → 노션 코드블록을 이전 CTA 블록으로 되돌리면 그 즉시 원래 홈. 저장소는 그대로 둔다.
 - **주의**: oopy 상단 메뉴(Home/Portfolio/Growth Hub/Program)는 oopy 대시보드 설정이다. 저장소에서 바꿀 수 없다. 서비스 카드(`home.js` HUBS)와 상단 메뉴는 관리처가 다르므로 시스템 주소를 바꾸면 **두 곳을 함께** 고친다.

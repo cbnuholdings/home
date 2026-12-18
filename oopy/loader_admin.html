@@ -1,0 +1,11 @@
+<head>
+  <!-- 구성원 입구(/admin) 화면 로더 — 노션 「내부 구성원용」 페이지 맨 위 html 코드블록에 그대로 붙여 넣는다 -->
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
+  <script>
+    (function () {
+      var B = 'https://cbnuholdings.github.io/home/assets/admin', v = Math.floor(Date.now() / 300000);
+      var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = B + '.css?v=' + v; document.head.appendChild(l);
+      var s = document.createElement('script'); s.defer = true; s.src = B + '.js?v=' + v; document.head.appendChild(s);
+    })();
+  </script>
+</head>

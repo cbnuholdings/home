@@ -13,6 +13,9 @@
 
   // soon: 아직 열리지 않은 시스템. 주소가 열리면 soon 줄만 지운다.
   var GROUPS = [
+    { title: '업무 관리', items: [
+      { name: '업무플래너', note: '사업별 업무와 일정, 성과를 관리하고 보고서를 만듭니다.', who: '지정된 구글 계정으로 로그인', href: 'https://plan.cbnuholdings.com/' }
+    ] },
     { title: '투자·가치평가', items: [
       { name: '투자심사 보고서 시스템', note: '기업 자료를 읽고 평가방법과 비중을 정해 투자심의검토보고서를 만듭니다.', who: '발급받은 계정으로 로그인', href: 'https://invest.cbnuholdings.com/', soon: '서버 준비 중입니다. 열리면 여기서 바로 들어갑니다.' },
       { name: '비상장주식 가치평가', note: '상속세 및 증여세법의 보충적 평가로 1주당 가액을 계산합니다.', who: '비밀번호로 로그인', href: 'https://stock-value.cbnuholdings.com/' }

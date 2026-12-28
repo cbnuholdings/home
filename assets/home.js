@@ -57,7 +57,7 @@
     portfolio: 'https://www.cbnuholdings.com/portfolio',
     // 공지 「전체 보기」는 외부 링크가 아니라 이 섹션 안에서 전 건을 펼치는 기능이다(2026-08-15).
     // 이전 notices 링크는 목록이 아니라 사업공지 글 1건(fa30f3e8…)으로 가고 있었다 → 제거.
-    admin: 'https://www.cbnuholdings.com/admin',
+    admin: 'https://staff.cbnuholdings.com/',
     // C-TOM(연구자·공급측) / C-TOM-D(기업·수요측 `/market`) — 2026-08-15 라이브. 정식 기술이전 신청·계약 안내도 C-TOM 기술마켓으로(2026-09-15 T-Market 아웃링크 폐기)
     ctomMarket: 'https://ctom.cbnuholdings.com/market',
     ctom: 'https://ctom.cbnuholdings.com/',

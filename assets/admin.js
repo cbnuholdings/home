@@ -35,7 +35,7 @@
       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="ad-sr">새 창</span></a></li>';
   }
   function html(open) {
-    return '<header class="ad-hero"><div class="ad-wrap"><h1>구성원 업무 시스템</h1><p>' +
+    return '<header class="ad-hero"><div class="ad-wrap"><h1>업무 시스템</h1><p>' +
       (open ? '업무에 맞는 시스템을 고르십시오. 시스템마다 따로 로그인합니다.' : '충북대학교기술지주 구성원이 쓰는 화면입니다.') + '</p></div></header>' +
       (open ? '<main class="ad-wrap ad-main">' + GROUPS.map(function (g, i) {
         return '<section aria-labelledby="ad-g' + i + '"><h2 id="ad-g' + i + '">' + esc(g.title) + '</h2><ul>' + g.items.map(item).join('') + '</ul></section>';
